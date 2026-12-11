@@ -1,156 +1,107 @@
-<h1 align="center">👋 Hi, I'm Abhishek Goud</h1>
-
-<h3 align="center">
-Software Engineer • Builder • Problem Solver
-</h3>
+<h1 align="center">Abhishek Goud</h1>
 
 <p align="center">
-Building scalable software • Exploring Web3 & AI • Understanding systems under the hood
+  <b>Software Developer · Web3 · Full-Stack · AI Automation</b><br/>
+               Indore, India · Software Developer
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/abhishek-goud"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:abhigoud198484@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://discordapp.com/users/snapcode09"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"/></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a **Software Engineer** who enjoys building reliable, scalable, and production-ready software.
-
-I’m driven by curiosity and enjoy understanding how systems work under the hood, solving engineering problems, and turning ideas into practical products.
-
-My work and projects span **modern web applications, blockchain, developer tools, and AI-powered products**, with a focus on writing clean, maintainable, and thoughtful software.
-
-Currently, I’m strengthening my **core software engineering fundamentals** while expanding my knowledge across **backend development, system design, and emerging technologies.
+I build reliable, scalable and production-ready software. My work covers modern web applications, blockchain DApps and AI-powered automation, with a focus on clean, maintainable code and understanding how systems work under the hood.
 
 ---
 
-# ⚡ Tech Stack
+## Live Projects
 
-### 🎨 Frontend
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://dao.mstblockchain.com/">
+        <img src="https://image.thum.io/get/width/700/crop/450/noanimate/https://dao.mstblockchain.com/" alt="MST DAO" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://headquarter.codesfortomorrow.com/">
+        <img src="https://image.thum.io/get/width/700/crop/450/noanimate/https://headquarter.codesfortomorrow.com/" alt="Headquarter" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://staging.escrowdx.com/">
+        <img src="https://image.thum.io/get/width/700/crop/450/noanimate/https://staging.escrowdx.com/" alt="EscrowDX" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>MST DAO</b><br/>
+      DAO governance application<br/>
+      <sub>Proposals · Voting · On-chain data</sub><br/>
+      <a href="https://dao.mstblockchain.com/">Visit site →</a>
+    </td>
+    <td align="center">
+      <b>Headquarter</b><br/>
+      AI recruitment automation<br/>
+      <sub>Gmail · Drive · Sheets · Gemini</sub><br/>
+      <a href="https://headquarter.codesfortomorrow.com/">Visit site →</a>
+    </td>
+    <td align="center">
+      <b>EscrowDX</b><br/>
+      Escrow-based DApp<br/>
+      <sub>Smart contracts · REST APIs · Staging</sub><br/>
+      <a href="https://staging.escrowdx.com/">Visit site →</a>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,typescript,nextjs,javascript,html,css,tailwind,vite" />
-</p>
-
-### ⚙️ Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,nextjs" />
-</p>
-
-### 🗃️ State Management
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=redux" />
-</p>
-
-- Redux Toolkit — client/application state
-- TanStack Query — server/API state
-- React Query caching & data synchronization
-
-### 🌐 Web3
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=solidity" height="55" />
-  <img
-    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/hardhat/default.svg"
-    height="55"
-    width="55"
-    alt="Hardhat"
-  />
-</p>
-
-- Solidity
-- Hardhat
-
-### ☕ Typed Language
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java" />
-</p>
-
-### 🛠️ Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel,vscode" />
-</p>
-+Swagger
-
-# 🔭 Currently Exploring
-
-* Advanced React Patterns
-* TypeScript
-* Next.js
-* State Management
-* Blockchain Development
-* Solidity
-* Smart Contract Security
-* Web3 Architecture
-* Decentralized Applications
 ---
 
-# 🔥 GitHub Streak
+## Focus Areas
+ 
+**Right now**
+ 
+- **Backend engineering:** building scalable APIs with Node.js and NestJS, including authentication, databases and clean architecture
+- **DevOps:** learning deployment, CI/CD and containers to ship and run backend services reliably
+- **AI Integration, Automation & Agents:** Building AI-powered applications, intelligent agents, and automated workflows using Gemini API, Gmail API, Google Drive API, and Google Sheets API, including tool calling, data processing, and third-party API integrations.
+ 
+**Experience so far**
+ 
+- **Web3 frontend:** DApps connected to smart contracts with Wagmi, viem and Ethers.js
+ 
+---
+
+## Tech Stack
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhigoud098&theme=tokyonight&hide_border=true"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,redux,vite,nodejs,express,nestjs,postgres,prisma,mongodb,redis,solidity,java,git,github,postman,figma,vercel,vscode,swagger&perline=8" />
+</p>
+
+<p align="center">
+  <sub><b>Web3:</b> Wagmi · viem · Ethers.js · Solidity · Hardhat &nbsp;|&nbsp; <b>AI:</b> Gemini API · Gmail / Drive / Sheets APIs</sub>
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Activity
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhigoud098&theme=tokyonight"
-    width="100%"
-    alt="GitHub Profile Details"
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhigoud098&theme=github_dark" width="100%" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhigoud098&theme=tokyonight"
-    width="49%"
-    alt="Top Languages by Repository"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhigoud098&theme=tokyonight"
-    width="49%"
-    alt="Top Languages by Commit"
-  />
-</p>
----
-
-# 📬 Connect
-
-<p align="center">
-
-<a href="https://linkedin.com/in/abhishek-goud">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:abhigoud198484@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/abhigoud098">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://discordapp.com/users/snapcode09">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhigoud098&theme=github_dark" width="49%" alt="Languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhigoud098&theme=github_dark" width="49%" alt="Languages by commit" />
 </p>
 
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=abhigoud098&label=Profile%20Views&color=00C6FF&style=for-the-badge"/>
-</p>
-
-<p align="center">
-<i>Thanks for visiting my profile! 🚀</i>
-</p>
-
-<p align="center">
-<i>Building software with simplicity, performance, and continuous learning.</i>
+  <sub>Open to conversations about Web3, full-stack and AI-automation work.</sub>
 </p>
