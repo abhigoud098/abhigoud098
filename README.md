@@ -1,4 +1,4 @@
-<h1 align="center">Abhishek Goud</h1>
+<h1 align="center">Abhishek</h1>
 
 <p align="center">
   <b>Software Developer · Web3 · Full-Stack · AI Automation</b><br/>
