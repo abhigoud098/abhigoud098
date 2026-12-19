@@ -1,8 +1,8 @@
-<h1 align="center">Abhishek</h1>
+<h1 align="center">Abhishek Goud</h1>
 
 <p align="center">
   <b>Software Developer · Web3 · Full-Stack · AI Automation</b><br/>
-               Indore, India · Software Developer
+                          Indore, India
 </p>
 
 <p align="center">
@@ -13,13 +13,13 @@
 
 ---
 
-## About
+## About Me
 
 I build reliable, scalable and production-ready software. My work covers modern web applications, blockchain DApps and AI-powered automation, with a focus on clean, maintainable code and understanding how systems work under the hood.
 
 ---
 
-## Live Projects
+## Live Projects - Work In Organization (Web3 & Automation Tool)
 
 <table>
   <tr>
@@ -78,13 +78,13 @@ I build reliable, scalable and production-ready software. My work covers modern 
 ---
 
 ## Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,redux,vite,nodejs,express,nestjs,postgres,prisma,mongodb,redis,solidity,java,git,github,postman,figma,vercel,vscode,swagger&perline=8" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,redux,vite,nodejs,express,nestjs,postgres,prisma,mongodb,redis,solidity,java,git,github,postman,figma,vercel,vscode,docker,nginx,linux,githubactions,prometheus,grafana&perline=8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" />
 </p>
 
 <p align="center">
-  <sub><b>Web3:</b> Wagmi · viem · Ethers.js · Solidity · Hardhat &nbsp;|&nbsp; <b>AI:</b> Gemini API · Gmail / Drive / Sheets APIs</sub>
+  <sub><b>Web3:</b> Wagmi · viem · Ethers.js · Solidity · Hardhat &nbsp;|&nbsp; <b>AI:</b> Gemini API · Gmail / Drive / Sheets APIs &nbsp;|&nbsp; <b>DevOps:</b> Docker · Nginx · GitHub Actions
 </p>
 
 ---
@@ -96,8 +96,7 @@ I build reliable, scalable and production-ready software. My work covers modern 
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhigoud098&theme=github_dark" width="49%" alt="Languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhigoud098&theme=github_dark" width="49%" alt="Languages by commit" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhigoud098&layout=compact&theme=github_dark&hide_border=true&langs_count=8" width="60%" alt="Top Languages" />
 </p>
 
 ---
