@@ -15,14 +15,6 @@
 
 I build web applications in Indore, India. My frontend work includes the MST DAO Portal, where I worked on wallet connections, validator lists and the flow between staking and delegation.
 
-## Personal projects
-
-| Project | What it does |
-| --- | --- |
-| [ShopSavy](https://github.com/abhigoud098/shopsavy-inventory-app) | Helps shopkeepers manage inventory and orders. I’m working on connecting sales, stock counts and customer credit in one dashboard. |
-| [DevOS](https://github.com/abhigoud098/devos) | Schedules study reviews and keeps notes available offline using IndexedDB and Dexie.js. |
-| [ABHISHEK.OS](https://github.com/abhigoud098/abhishek-goud-portfolio) | An interactive 3D portfolio built with Next.js, TypeScript and GSAP. |
-
 ## Team projects
 
 <table>
