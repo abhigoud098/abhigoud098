@@ -1,25 +1,29 @@
 <h1 align="center">Abhishek Goud</h1>
 
 <p align="center">
-  <b>Software Developer · Web3 · Full-Stack · AI Automation</b><br/>
+  <b>Full-Stack Software Engineer · React · TypeScript · Node.js</b><br/>
                           Indore, India
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/abhishek-goud"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/abhishek-goud-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:abhigoud198484@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://discordapp.com/users/snapcode09"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"/></a>
 </p>
 
 ---
 
-## About Me
+I build web applications in Indore, India. My frontend work includes the MST DAO Portal, where I worked on wallet connections, validator lists and the flow between staking and delegation.
 
-I build reliable, scalable and production-ready software. My work covers modern web applications, blockchain DApps and AI-powered automation, with a focus on clean, maintainable code and understanding how systems work under the hood.
+## Personal projects
 
----
+| Project | What it does |
+| --- | --- |
+| [ShopSavy](https://github.com/abhigoud098/shopsavy-inventory-app) | Helps shopkeepers manage inventory and orders. I’m working on connecting sales, stock counts and customer credit in one dashboard. |
+| [DevOS](https://github.com/abhigoud098/devos) | Schedules study reviews and keeps notes available offline using IndexedDB and Dexie.js. |
+| [ABHISHEK.OS](https://github.com/abhigoud098/abhishek-goud-portfolio) | An interactive 3D portfolio built with Next.js, TypeScript and GSAP. |
 
-## Live Projects - Work In Organization (Web3 & Automation Tool)
+## Team projects
 
 <table>
   <tr>
@@ -63,19 +67,9 @@ I build reliable, scalable and production-ready software. My work covers modern 
 
 ---
 
-## Focus Areas
- 
-**Right now**
- 
-- **Backend engineering:** building scalable APIs with Node.js and NestJS, including authentication, databases and clean architecture
-- **DevOps:** learning deployment, CI/CD and containers to ship and run backend services reliably
-- **AI Integration, Automation & Agents:** Building AI-powered applications, intelligent agents, and automated workflows using Gemini API, Gmail API, Google Drive API, and Google Sheets API, including tool calling, data processing, and third-party API integrations.
- 
-**Experience so far**
- 
-- **Web3 frontend:** DApps connected to smart contracts with Wagmi, viem and Ethers.js
- 
----
+## What I’m learning
+
+I’m using Node.js and NestJS to explore API design and authentication. I’m also learning how to test and deploy services with Docker and GitHub Actions.
 
 ## Tech Stack
 <p align="center">
@@ -102,5 +96,5 @@ I build reliable, scalable and production-ready software. My work covers modern 
 ---
 
 <p align="center">
-  <sub>Open to conversations about Web3, full-stack and AI-automation work.</sub>
+  <sub>Open to frontend and full-stack engineering opportunities.</sub>
 </p>
